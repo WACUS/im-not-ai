@@ -1,7 +1,7 @@
 ---
 name: humanize-redo
-description: 가장 최근 윤문 결과를 2차로 다시 다듬는다 — 특정 카테고리·문단·강도 조정도 가능. humanize-korean strict 윤문(Phase B)을 기존 run_id에 재실행해 잔존 finding을 처리한다. 트리거 — "/humanize-redo".
-argument-hint: "[조정 지시 — 예: \"번역투만 다시\" \"이 문단만\" \"강도 낮춰\"]"
+description: 가장 최근에 고친 글을 한 번 더 다듬는다. 특정 문단만, 번역투만, 덜 고치게 하는 식으로 골라서 다시 할 수 있다. 내부적으로는 humanize-korean strict 경로(Phase B)를 기존 run_id에 재실행해 잔존 finding을 처리한다. 트리거 — "/humanize-redo".
+argument-hint: "[다시 고칠 내용, 예: \"번역투만 다시\" \"이 문단만\" \"덜 고쳐 줘\"]"
 disable-model-invocation: true
 ---
 
